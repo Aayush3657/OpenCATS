@@ -1,5 +1,10 @@
 {
     "name": "opencats/opencats",
+    "require": {
+        "php": "^8.3",
+        "phpmailer/phpmailer": "^6.5.0",
+        "ckeditor/ckeditor": "^4.16.0"
+    },
     "require-dev": {
         "behat/behat": "~3.0.4",
         "phpunit/phpunit": "^7.5.7",
@@ -13,9 +18,5 @@
         "psr-4": {
             "OpenCATS\\": "src/OpenCATS/"
         }
-    },
-    "require": {
-        "phpmailer/phpmailer": "^6.5.0",
-        "ckeditor/ckeditor": "^4.16.0"
     }
 }
