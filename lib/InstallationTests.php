@@ -182,7 +182,7 @@ class InstallationTests
     /* magic_quotes_runtime cannot be enabled. */
     public static function checkMagicQuotes()
     {
-        if (!self::DEBUG_FAIL && !get_magic_quotes_runtime())
+        if (!self::DEBUG_FAIL && (!function_exists('get_magic_quotes_runtime') || !get_magic_quotes_runtime()))
         {
             echo '<tr class="pass"><td>PHP.ini: magic_quotes_runtime is disabled.</td></tr>';
             return true;
